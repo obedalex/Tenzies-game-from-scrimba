@@ -1,0 +1,3 @@
+body {
+  @apply m-0 bg-[#0B2434] p-5 h-screen flex justify-center items-center;
+}

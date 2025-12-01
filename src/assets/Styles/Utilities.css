@@ -1,0 +1,5 @@
+
+.container-center {
+  @apply flex justify-center items-center h-screen bg-[#0B2434] p-5;
+}
+
